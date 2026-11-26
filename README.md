@@ -324,6 +324,56 @@ Neo Geo 68K RAM 位址，例如：
 - Release build 不會開 console。
 - `config/`、`roms/`、`saves/`、`system/` 是本機資料，不會進入 git。
 
+## KOF98 蹲 B 確反訓練
+
+Python MaskablePPO 用 qneogeo 原有的 C++ 訓練 runtime 與 FBNeo，練習讓京擋住羅伯特的普通攻擊後，決定繼續蹲防還是送一幀下＋B。模型讀距離、停格、反應倒數與動畫等 RAM 欄位。獎勵等於羅伯特掉血減京掉血。 [qneogeo 訓練 runtime](#kof98-ppo-training)
+
+[第 7 局的 68000 追蹤](docs/kof98/replay7-m68k.md) 收錄收招分支、RAM 位址、取消指令的逐幀驗證、C 轉寫和 FBNeo 的擋後確反對照。
+
+Mac 先建置原生 runtime，再用本機 KOF98 ROM 與 Neo Geo BIOS 產生起始狀態和資料。此版驗證用 qneogeo `f9a0fce` 和 FBNeo `32958a8`。
+
+```sh
+uv venv --python 3.12 build/ppo-venv
+uv pip install --python build/ppo-venv/bin/python 'torch==2.15.0' -r training/requirements.txt
+
+training/build_fbneo_macos.sh . /path/to/FBNeo
+build/ppo-venv/bin/python training/fbneo_bootstrap.py \
+  --runtime build/fbneo-native/libfbneo_training.dylib \
+  --core build/fbneo-native/fbneo_neogeo_libretro.dylib \
+  --rom /path/to/fbneo-roms/kof98.zip --system /path/to/fbneo-roms \
+  --output build/fbneo-native/kyo-robert.state
+build/ppo-venv/bin/python training/punish.py collect \
+  --runtime build/fbneo-native/libfbneo_training.dylib \
+  --core build/fbneo-native/fbneo_neogeo_libretro.dylib \
+  --rom /path/to/fbneo-roms/kof98.zip --bios-dir /path/to/fbneo-roms \
+  --state build/fbneo-native/kyo-robert.state --dataset build/kof98-punish.json
+build/ppo-venv/bin/python training/punish.py train \
+  --dataset build/kof98-punish.json --output build/ppo-cpu --device cpu --steps 20000
+```
+
+擋住攻擊後，收集器用同一快照逐幀比對兩條路線。兩條路線都讓羅伯特嘗試蹲防，其中一條讓京多按一次蹲 B。確認京施展普通蹲 B、羅伯特扣血、京未扣血、持續防守的對照無同樣傷害，才記為命中。命中分岔會再重跑一次。第 7 局的既有追蹤用於對照「快照後下一幀送輸入」與命中幀的定義。
+
+資料按起始距離或場上位置整組切分。訓練會平均採樣有窗口和無窗口的情境，部分回合從擋住後的已測幀開始。測試一律從擋住前一幀開始。確反命中率以存在確反窗口的情境為分母，誤出手率以實際按蹲 B 的次數為分母。
+
+`report.json` 也提供一組保守評估。只有當目前 RAM 觀測在訓練資料中有實測命中，且同一觀測的所有分岔結果一致時，才允許模型出蹲 B。未知和結果衝突的觀測繼續守。這組條件存在 `verified-input-mask.json`，獎勵仍只用 HP。模型與報告放在 `--output`。同一個訓練命令也支援 Apple GPU 的 `--device mps`。 [PyTorch MPS](https://docs.pytorch.org/docs/2.15/notes/mps.html)
+
+### 用 RTX 4080 訓練
+
+把用 FBNeo 收集的資料集 `kof98-punish.json` 複製到訓練機的專案 `build/` 目錄。在 Linux x86-64 或 WSL 2 Ubuntu 使用 Python 3.12 和相容的 NVIDIA 驅動。WSL 2 使用 Windows 主機上的 NVIDIA 驅動。 [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)
+
+```sh
+nvidia-smi
+python3.12 -m venv build/ppo-venv
+build/ppo-venv/bin/python -m pip install 'torch==2.15.0+cu132' \
+  --index-url https://download.pytorch.org/whl/cu132
+build/ppo-venv/bin/python -m pip install -r training/requirements.txt
+build/ppo-venv/bin/python -c 'import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name(0))'
+build/ppo-venv/bin/python training/punish.py train \
+  --dataset build/kof98-punish.json --output build/ppo-rtx4080 --device cuda --steps 20000
+```
+
+這個課題使用小型 MLP，同一份資料也能在 RTX 4080 主機上用 `--device cpu` 跑，用兩次的耗時判斷這個模型適合的運算裝置。 [PyTorch CUDA 套件](https://download.pytorch.org/whl/cu132/torch/) · [Stable Baselines3 PPO](https://stable-baselines3.readthedocs.io/en/master/modules/ppo.html)
+
 ## KOF98 PPO Training
 
 `fbneo_training.dll` 提供無音訊的 FBNeo 訓練 runtime。Python 透過 ctypes 使用

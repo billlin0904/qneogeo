@@ -1,0 +1,170 @@
+--- a/tools/fbneo_training.cpp
++++ b/tools/fbneo_training.cpp
+@@ -1,7 +1,11 @@
+ #define KOF_ENV_BUILD
+ #include "fbneo_training.h"
+
++#ifdef _WIN32
+ #include <windows.h>
++#else
++#include <dlfcn.h>
++#endif
+
+ #include <algorithm>
+ #include <array>
+@@ -9,6 +13,7 @@
+ #include <cstdarg>
+ #include <cstdio>
+ #include <cstdint>
++#include <cwchar>
+ #include <cstdlib>
+ #include <filesystem>
+ #include <fstream>
+@@ -60,30 +65,51 @@
+ using retro_get_memory_data_t = void *(*)(unsigned);
+ using retro_get_memory_size_t = size_t (*)(unsigned);
+
+-std::string utf8FromWide(const wchar_t *text) {
+-    if (!text || text[0] == L'\0')
+-        return {};
+-
+-    const int size = WideCharToMultiByte(CP_UTF8, 0, text, -1, nullptr, 0, nullptr, nullptr);
+-    if (size <= 1)
+-        return {};
+-
+-    std::string result(static_cast<size_t>(size - 1), '\0');
+-    WideCharToMultiByte(CP_UTF8, 0, text, -1, result.data(), size, nullptr, nullptr);
+-    return result;
+-}
+-
+-std::wstring absoluteWidePath(const wchar_t *path) {
++std::filesystem::path absolutePath(const wchar_t *path) {
+     if (!path || path[0] == L'\0')
+         return {};
+
+-    return std::filesystem::absolute(std::filesystem::path(path)).wstring();
++#ifdef _WIN32
++    return std::filesystem::absolute(std::filesystem::path(path));
++#else
++    const std::u32string utf32(path, path + std::wcslen(path));
++    return std::filesystem::absolute(std::filesystem::path(utf32));
++#endif
+ }
+
+ std::string absoluteUtf8Path(const wchar_t *path) {
+-    const std::wstring wide = absoluteWidePath(path);
+-    return utf8FromWide(wide.c_str());
+-}
++    return absolutePath(path).u8string();
++}
++
++#ifdef _WIN32
++using CoreLibrary = HMODULE;
++
++CoreLibrary openCore(const std::filesystem::path &path) {
++    return LoadLibraryW(path.c_str());
++}
++
++void closeCore(CoreLibrary library) {
++    FreeLibrary(library);
++}
++
++auto coreSymbol(CoreLibrary library, const char *name) {
++    return GetProcAddress(library, name);
++}
++#else
++using CoreLibrary = void *;
++
++CoreLibrary openCore(const std::filesystem::path &path) {
++    return dlopen(path.c_str(), RTLD_LOCAL | RTLD_NOW);
++}
++
++void closeCore(CoreLibrary library) {
++    dlclose(library);
++}
++
++auto coreSymbol(CoreLibrary library, const char *name) {
++    return dlsym(library, name);
++}
++#endif
+
+ void logPrintf(retro_log_level level, const char *format, ...) {
+     const char *prefix = "info";
+@@ -474,7 +500,7 @@
+ };
+
+ struct CachedState {
+-    std::wstring path;
++    std::filesystem::path path;
+     std::vector<uint8_t> data;
+
+     void clear() {
+@@ -1161,11 +1187,11 @@
+     bool loadCore(const wchar_t *core_path) {
+         close();
+
+-        const std::wstring core_path_w = absoluteWidePath(core_path);
+-        if (core_path_w.empty())
++        const auto path = absolutePath(core_path);
++        if (path.empty())
+             return fail("Core path is empty.");
+
+-        library_ = LoadLibraryW(core_path_w.c_str());
++        library_ = openCore(path);
+         if (!library_)
+             return fail("Could not load FBNeo libretro core.");
+
+@@ -1258,7 +1284,7 @@
+         if (!game_loaded_ || !retro_unserialize_)
+             return fail("No loaded game for state load.");
+
+-        const std::wstring path = absoluteWidePath(state_path);
++        const auto path = absolutePath(state_path);
+         if (path.empty())
+             return fail("State path is empty.");
+         if (!cacheStateFile(path))
+@@ -1294,7 +1320,7 @@
+         if (!retro_serialize_(data.data(), data.size()))
+             return fail("Core could not serialize state.");
+
+-        const std::wstring path = absoluteWidePath(state_path);
++        const auto path = absolutePath(state_path);
+         std::ofstream file(path, std::ios::binary);
+         if (!file)
+             return fail("Could not open state file for writing.");
+@@ -3578,7 +3604,7 @@
+         return false;
+     }
+
+-    bool cacheStateFile(const std::wstring &path) {
++    bool cacheStateFile(const std::filesystem::path &path) {
+         if (path == cached_state_.path && !cached_state_.data.empty())
+             return true;
+
+@@ -3615,7 +3641,7 @@
+         initialized_ = false;
+
+         if (library_)
+-            FreeLibrary(library_);
++            closeCore(library_);
+         library_ = nullptr;
+         resetSymbols();
+
+@@ -3658,7 +3684,7 @@
+             "T must be a function pointer type"
+         );
+
+-        auto *symbol = GetProcAddress(library_, name);
++        auto symbol = coreSymbol(library_, name);
+         if (!symbol)
+             throw std::runtime_error(name);
+
+@@ -3748,7 +3774,7 @@
+         return g_active_runtime ? g_active_runtime->inputState(port, device, index, id) : 0;
+     }
+
+-    HMODULE library_ = nullptr;
++    CoreLibrary library_ = nullptr;
+     bool initialized_ = false;
+     bool game_loaded_ = false;
+     std::array<kof_env_joypad_state, PLAYER_PORT_COUNT> joypads_ {};
