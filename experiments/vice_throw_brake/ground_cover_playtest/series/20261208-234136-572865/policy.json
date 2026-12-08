@@ -1,0 +1,25 @@
+{
+  "p1": "human Vice",
+  "p2": "Iori AI",
+  "rounds": 10,
+  "stage3": true,
+  "sha256": "3f5dcb8e90d35e8f823649c05f1ccf3557f75843a878a2ec88d66433fcde8ca6",
+  "opening_sha256": "676aab4304826767150c89f458faa5c989121f11c116a2b5a75862bd65cfbace",
+  "global_evaluator_version": "global_v1_4",
+  "mode_probability": "contact.pt",
+  "contact_sha256": "d3b98a78a2cc97da931e0c24ef4b064983a3d0c535ba62edc58713dfc8eb518b",
+  "vice_jump_counter": {
+    "enabled": true,
+    "landing_y": 211
+  },
+  "vice_guard_adjust": {
+    "air_act": 123,
+    "air_gap": 100,
+    "probe_brake_gap": 45,
+    "ground_throw_cue_gap": 58
+  },
+  "vice_after_block": {
+    "ground_d_frames": 10,
+    "jump_d_frames": 28
+  }
+}

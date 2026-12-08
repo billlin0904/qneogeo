@@ -1,0 +1,23 @@
+[
+  {
+    "round": 1,
+    "winner": "Iori",
+    "vice_hp": 0,
+    "iori_hp": 42,
+    "frames": 2153
+  },
+  {
+    "round": 2,
+    "winner": "Vice",
+    "vice_hp": 34,
+    "iori_hp": 0,
+    "frames": 1468
+  },
+  {
+    "round": 3,
+    "winner": "Iori",
+    "vice_hp": 0,
+    "iori_hp": 39,
+    "frames": 1886
+  }
+]

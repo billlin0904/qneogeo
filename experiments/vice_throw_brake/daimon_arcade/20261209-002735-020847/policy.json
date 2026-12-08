@@ -1,0 +1,123 @@
+{
+  "difficulty": 8,
+  "openings": [
+    {
+      "number": 1,
+      "delay": 21,
+      "extra": 245,
+      "sha256": "407906f59360d5508b69c6591962bcdc1c47dda79e2510d1313ee24a34da2ed6",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 2,
+      "delay": 45,
+      "extra": 245,
+      "sha256": "2e6b27ebf29ac143f6c5f463aacb8f36d04331e32211aa4143e54fa708fdc31b",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 3,
+      "delay": 47,
+      "extra": 249,
+      "sha256": "424f165fe8fdfc9bb9ce8fd5c79aa4024bd6c83f5fa5cfcc89b0e130332a8f52",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 4,
+      "delay": 74,
+      "extra": 245,
+      "sha256": "ba5f6d492040850727f927061e66e1ee566cecaabd9b3d93b639c7a202dd6c95",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 5,
+      "delay": 113,
+      "extra": 245,
+      "sha256": "a2347fe4586ce16840189e6643a93d6b41146c6ae9efb8f191f08fde26abdf76",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 6,
+      "delay": 129,
+      "extra": 245,
+      "sha256": "58edc86a87358c9517c736d61ef5e92701d8d610eaf9fca30cb764616a8ecb66",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 7,
+      "delay": 178,
+      "extra": 249,
+      "sha256": "cc2d8b0211fa05e92cb16a5d3d2f845687daaddadd723c9f90aec91ef767ae87",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 8,
+      "delay": 211,
+      "extra": 245,
+      "sha256": "c2b44e54444e629cf4cd22dea0e25793649b3ef34e7662f1f2d7ae47cf2875a6",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 9,
+      "delay": 277,
+      "extra": 245,
+      "sha256": "a5369080efd314f09d39d860508ec6274bd1d4a18589ee1c4eb74c284e7ba606",
+      "initial_hp": [
+        103,
+        103
+      ]
+    },
+    {
+      "number": 10,
+      "delay": 314,
+      "extra": 245,
+      "sha256": "971f347aa315edbedeffde5ad1d3611b118b6a8216f8b3f313d7a5bb77cbc80c",
+      "initial_hp": [
+        103,
+        103
+      ]
+    }
+  ],
+  "p1": "Iori AI",
+  "p2": "native CPU Daimon",
+  "seeds": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "global_evaluator_version": "global_v1_4",
+  "mode_probability": "contact.pt",
+  "contact_sha256": "d3b98a78a2cc97da931e0c24ef4b064983a3d0c535ba62edc58713dfc8eb518b",
+  "rekka_wake_fallback": "observed_grounded_knockdown_329_rise_72_low_or_guard"
+}

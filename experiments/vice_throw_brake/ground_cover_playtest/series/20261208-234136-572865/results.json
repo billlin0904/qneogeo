@@ -1,0 +1,72 @@
+[
+  {
+    "round": 1,
+    "winner": "Iori",
+    "vice_hp": 0,
+    "iori_hp": 91,
+    "frames": 2416
+  },
+  {
+    "round": 2,
+    "winner": "Vice",
+    "vice_hp": 75,
+    "iori_hp": 26,
+    "frames": 2821
+  },
+  {
+    "round": 3,
+    "winner": "Iori",
+    "vice_hp": 19,
+    "iori_hp": 29,
+    "frames": 2810
+  },
+  {
+    "round": 4,
+    "winner": "Vice",
+    "vice_hp": 83,
+    "iori_hp": 0,
+    "frames": 1986
+  },
+  {
+    "round": 5,
+    "winner": "Vice",
+    "vice_hp": 103,
+    "iori_hp": 0,
+    "frames": 1136
+  },
+  {
+    "round": 6,
+    "winner": "Iori",
+    "vice_hp": 0,
+    "iori_hp": 43,
+    "frames": 1902
+  },
+  {
+    "round": 7,
+    "winner": "Vice",
+    "vice_hp": 33,
+    "iori_hp": 0,
+    "frames": 2247
+  },
+  {
+    "round": 8,
+    "winner": "Vice",
+    "vice_hp": 67,
+    "iori_hp": 0,
+    "frames": 1930
+  },
+  {
+    "round": 9,
+    "winner": "Iori",
+    "vice_hp": 1,
+    "iori_hp": 65,
+    "frames": 2821
+  },
+  {
+    "round": 10,
+    "winner": "Vice",
+    "vice_hp": 41,
+    "iori_hp": 0,
+    "frames": 2199
+  }
+]

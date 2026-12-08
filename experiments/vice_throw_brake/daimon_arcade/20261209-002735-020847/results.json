@@ -1,0 +1,72 @@
+[
+  {
+    "round": 1,
+    "frames": 2370,
+    "iori_hp": 103,
+    "daimon_hp": 0,
+    "reason": "KO"
+  },
+  {
+    "round": 2,
+    "frames": 1972,
+    "iori_hp": 95,
+    "daimon_hp": 0,
+    "reason": "KO"
+  },
+  {
+    "round": 3,
+    "frames": 2207,
+    "iori_hp": 0,
+    "daimon_hp": 103,
+    "reason": "KO"
+  },
+  {
+    "round": 4,
+    "frames": 3048,
+    "iori_hp": 12,
+    "daimon_hp": 38,
+    "reason": "TIME"
+  },
+  {
+    "round": 5,
+    "frames": 2144,
+    "iori_hp": 29,
+    "daimon_hp": 0,
+    "reason": "KO"
+  },
+  {
+    "round": 6,
+    "frames": 1407,
+    "iori_hp": 57,
+    "daimon_hp": 0,
+    "reason": "KO"
+  },
+  {
+    "round": 7,
+    "frames": 3060,
+    "iori_hp": 7,
+    "daimon_hp": 56,
+    "reason": "TIME"
+  },
+  {
+    "round": 8,
+    "frames": 2401,
+    "iori_hp": 27,
+    "daimon_hp": 0,
+    "reason": "KO"
+  },
+  {
+    "round": 9,
+    "frames": 2884,
+    "iori_hp": 0,
+    "daimon_hp": 38,
+    "reason": "KO"
+  },
+  {
+    "round": 10,
+    "frames": 1491,
+    "iori_hp": 0,
+    "daimon_hp": 101,
+    "reason": "KO"
+  }
+]

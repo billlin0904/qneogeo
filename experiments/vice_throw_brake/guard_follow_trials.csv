@@ -1,0 +1,131 @@
+round,anchor,first_act,arm,next_frame,next_result,next_act,events
+1,362,123,original,388,counter,107,388/counter/107
+1,362,123,follow,388,block,107,388/block/107 411/block/107
+1,449,123,original,490,hurt,122,490/hurt/122
+1,449,123,follow,,none,,
+2,81,107,original,104,block,107,104/block/107
+2,81,107,follow,104,block,107,104/block/107
+2,104,107,original,,none,,
+2,104,107,follow,,none,,
+2,649,123,original,673,hurt,107,673/hurt/107 696/hurt/107
+2,649,123,follow,673,block,107,673/block/107 696/block/107
+2,830,123,original,853,hurt,107,853/hurt/107 876/hurt/107
+2,830,123,follow,853,block,107,853/block/107 876/block/107
+2,1001,123,original,1022,hurt,107,1022/hurt/107 1045/hurt/107
+2,1001,123,follow,1022,block,107,1022/block/107 1045/block/107
+2,1638,123,original,1660,block,107,1660/block/107 1683/block/107
+2,1638,123,follow,1660,block,107,1660/block/107 1683/block/107
+2,1660,107,original,1683,block,107,1683/block/107 1708/block/151
+2,1660,107,follow,1683,block,107,1683/block/107 1708/block/151
+2,1683,107,original,1708,block,151,1708/block/151
+2,1683,107,follow,1708,block,151,1708/block/151
+2,1910,123,original,,none,,
+2,1910,123,follow,,none,,
+3,466,123,original,488,hurt,107,488/hurt/107 511/hurt/107
+3,466,123,follow,488,block,107,488/block/107 511/block/107
+3,648,123,original,671,hurt,107,671/hurt/107 694/hurt/107
+3,648,123,follow,671,block,107,671/block/107 694/block/107
+3,903,123,original,924,hurt,107,924/hurt/107 947/hurt/107
+3,903,123,follow,924,block,107,924/block/107 947/block/107
+3,1149,123,original,1169,block,107,1169/block/107 1192/block/107
+3,1149,123,follow,1169,block,107,1169/block/107 1192/block/107
+3,1169,107,original,1192,block,107,1192/block/107 1217/block/151
+3,1169,107,follow,1192,block,107,1192/block/107 1217/block/151
+3,1192,107,original,1217,block,151,1217/block/151
+3,1192,107,follow,1217,block,151,1217/block/151
+4,169,123,original,195,block,108,195/block/108
+4,169,123,follow,,none,,
+4,294,107,original,317,block,107,317/block/107 342/block/151
+4,294,107,follow,317,block,107,317/block/107 342/block/151
+4,317,107,original,342,block,151,342/block/151
+4,317,107,follow,342,block,151,342/block/151
+4,435,123,original,461,counter,108,461/counter/108
+4,435,123,follow,,none,,
+4,817,123,original,838,hurt,107,838/hurt/107 861/hurt/107
+4,817,123,follow,838,block,107,838/block/107 861/block/107
+4,1276,123,original,1297,hurt,107,1297/hurt/107 1320/hurt/107
+4,1276,123,follow,1297,block,107,1297/block/107 1320/block/107
+5,60,123,original,81,hurt,107,81/hurt/107 104/hurt/107
+5,60,123,follow,81,block,107,81/block/107 104/block/107
+5,234,123,original,255,hurt,107,255/hurt/107 278/hurt/107
+5,234,123,follow,255,block,107,255/block/107 278/block/107
+5,589,123,original,612,hurt,107,612/hurt/107
+5,589,123,follow,612,block,107,612/block/107 635/block/107
+5,743,107,original,766,block,107,766/block/107 791/block/151
+5,743,107,follow,766,block,107,766/block/107 791/block/151
+5,766,107,original,791,block,151,791/block/151
+5,766,107,follow,791,block,151,791/block/151
+5,866,123,original,890,hurt,107,890/hurt/107 913/hurt/107
+5,866,123,follow,890,block,107,890/block/107 913/block/107
+6,80,107,original,103,block,107,103/block/107 128/block/151
+6,80,107,follow,103,block,107,103/block/107 128/block/151
+6,103,107,original,128,block,151,128/block/151
+6,103,107,follow,128,block,151,128/block/151
+6,555,123,original,577,hurt,107,577/hurt/107 600/hurt/107
+6,555,123,follow,577,block,107,577/block/107 600/block/107
+6,736,123,original,757,hurt,107,757/hurt/107 780/hurt/107
+6,736,123,follow,757,block,107,757/block/107 780/block/107
+6,1095,123,original,1121,counter,1,1121/counter/1 1142/counter/260
+6,1095,123,follow,,none,,
+6,1461,123,original,1488,block,108,1488/block/108
+6,1461,123,follow,,none,,
+6,1612,123,original,1643,grab,160,1643/grab/160
+6,1612,123,follow,,none,,
+7,80,107,original,103,block,107,103/block/107 128/block/151
+7,80,107,follow,103,block,107,103/block/107 128/block/151
+7,103,107,original,128,block,151,128/block/151
+7,103,107,follow,128,block,151,128/block/151
+7,215,123,original,239,hurt,107,239/hurt/107 262/hurt/107
+7,215,123,follow,239,block,107,239/block/107 262/block/107
+7,648,123,original,669,hurt,107,669/hurt/107 692/hurt/107
+7,648,123,follow,669,block,107,669/block/107 692/block/107
+8,258,123,original,281,hurt,107,281/hurt/107 304/hurt/107
+8,258,123,follow,281,block,107,281/block/107 304/block/107
+8,509,123,original,530,hurt,107,530/hurt/107 553/hurt/107
+8,509,123,follow,530,block,107,530/block/107 553/block/107
+8,958,123,original,980,hurt,107,980/hurt/107 1003/hurt/107
+8,958,123,follow,980,block,107,980/block/107 1003/block/107
+9,61,123,original,82,hurt,107,82/hurt/107 105/hurt/107
+9,61,123,follow,82,block,107,82/block/107 105/block/107
+9,310,123,original,331,hurt,107,331/hurt/107 354/hurt/107
+9,310,123,follow,331,block,107,331/block/107 354/block/107
+9,794,123,original,820,counter,108,820/counter/108
+9,794,123,follow,,none,,
+9,903,123,original,929,counter,108,929/counter/108
+9,903,123,follow,,none,,
+9,1066,107,original,1089,block,107,1089/block/107
+9,1066,107,follow,1089,block,107,1089/block/107
+9,1089,107,original,,none,,
+9,1089,107,follow,,none,,
+9,1194,123,original,1220,counter,108,1220/counter/108
+9,1194,123,follow,,none,,
+9,1322,107,original,,none,,
+9,1322,107,follow,,none,,
+9,1416,123,original,1439,block,107,1439/block/107 1462/block/107
+9,1416,123,follow,1439,block,107,1439/block/107 1462/block/107
+9,1439,107,original,1462,block,107,1462/block/107 1487/block/151
+9,1439,107,follow,1462,block,107,1462/block/107 1487/block/151
+9,1462,107,original,1487,block,151,1487/block/151
+9,1462,107,follow,1487,block,151,1487/block/151
+9,1563,123,original,1591,hurt,107,1591/hurt/107 1614/hurt/107
+9,1563,123,follow,1591,block,107,1591/block/107 1614/block/107
+9,1751,123,original,1772,block,107,1772/block/107 1795/block/107
+9,1751,123,follow,1772,block,107,1772/block/107 1795/block/107
+9,1772,107,original,1795,block,107,1795/block/107 1820/hurt/151
+9,1772,107,follow,1795,block,107,1795/block/107 1820/hurt/151
+9,1795,107,original,1820,hurt,151,1820/hurt/151
+9,1795,107,follow,1820,hurt,151,1820/hurt/151
+10,78,107,original,101,block,107,101/block/107 126/block/151
+10,78,107,follow,101,block,107,101/block/107 126/block/151
+10,101,107,original,126,block,151,126/block/151
+10,101,107,follow,126,block,151,126/block/151
+10,497,123,original,518,hurt,107,518/hurt/107 541/hurt/107
+10,497,123,follow,518,block,107,518/block/107 541/block/107
+10,674,123,original,696,hurt,107,696/hurt/107 719/hurt/107
+10,674,123,follow,696,block,107,696/block/107 719/block/107
+10,855,123,original,875,block,107,875/block/107 898/block/107
+10,855,123,follow,875,block,107,875/block/107 898/block/107
+10,875,107,original,898,block,107,898/block/107 923/block/151
+10,875,107,follow,898,block,107,898/block/107 923/block/151
+10,898,107,original,923,block,151,923/block/151
+10,898,107,follow,923,block,151,923/block/151

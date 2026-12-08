@@ -1,0 +1,143 @@
+round,anchor,first_act,arm,next_frame,next_result,next_act,events
+1,177,123,played,202,block,107,202/block/107 225/block/107
+1,177,123,cover_disabled_at_block,202,hurt,107,202/hurt/107 225/hurt/107
+1,202,107,played,225,block,107,225/block/107 252/block/151
+1,202,107,cover_disabled_at_block,225,block,107,225/block/107 252/block/151
+1,225,107,played,252,block,151,252/block/151
+1,225,107,cover_disabled_at_block,252,block,151,252/block/151
+1,440,123,played,463,block,107,463/block/107 486/block/107
+1,440,123,cover_disabled_at_block,463,hurt,107,463/hurt/107 486/hurt/107
+1,463,107,played,486,block,107,486/block/107 511/block/151
+1,463,107,cover_disabled_at_block,486,block,107,486/block/107 511/block/151
+1,486,107,played,511,block,151,511/block/151 545/counter/153
+1,486,107,cover_disabled_at_block,511,block,151,511/block/151 545/counter/153
+1,888,123,played,,none,,
+1,888,123,cover_disabled_at_block,915,block,108,915/block/108
+1,1961,123,played,2010,block,123,2010/block/123
+1,1961,123,cover_disabled_at_block,2010,block,123,2010/block/123
+1,2010,123,played,2032,block,107,2032/block/107 2055/block/107
+1,2010,123,cover_disabled_at_block,2032,block,107,2032/block/107 2055/block/107
+1,2032,107,played,2055,block,107,2055/block/107 2080/block/151
+1,2032,107,cover_disabled_at_block,2055,block,107,2055/block/107 2080/block/151
+1,2055,107,played,2080,block,151,2080/block/151
+1,2055,107,cover_disabled_at_block,2080,block,151,2080/block/151
+1,2172,123,played,2193,block,107,2193/block/107
+1,2172,123,cover_disabled_at_block,2193,block,107,2193/block/107
+1,2193,107,played,2241,hurt,151,2241/hurt/151
+1,2193,107,cover_disabled_at_block,2241,hurt,151,2241/hurt/151
+1,2350,123,played,2372,block,107,2372/block/107 2395/block/107
+1,2350,123,cover_disabled_at_block,2372,block,107,2372/block/107 2395/block/107
+1,2372,107,played,2395,block,107,2395/block/107 2420/block/151
+1,2372,107,cover_disabled_at_block,2395,block,107,2395/block/107 2420/block/151
+1,2395,107,played,2420,block,151,2420/block/151
+1,2395,107,cover_disabled_at_block,2420,block,151,2420/block/151
+2,78,107,played,101,block,107,101/block/107 126/block/151
+2,78,107,cover_disabled_at_block,101,block,107,101/block/107 126/block/151
+2,101,107,played,126,block,151,126/block/151
+2,101,107,cover_disabled_at_block,126,block,151,126/block/151
+2,204,123,played,227,block,107,227/block/107 250/block/107
+2,204,123,cover_disabled_at_block,227,hurt,107,227/hurt/107 250/hurt/107
+2,227,107,played,250,block,107,250/block/107 275/block/151
+2,227,107,cover_disabled_at_block,250,block,107,250/block/107 275/block/151
+2,250,107,played,275,block,151,275/block/151
+2,250,107,cover_disabled_at_block,275,block,151,275/block/151
+2,353,123,played,397,hurt,107,397/hurt/107
+2,353,123,cover_disabled_at_block,374,hurt,107,374/hurt/107 397/hurt/107
+2,527,123,played,548,block,107,548/block/107 571/block/107
+2,527,123,cover_disabled_at_block,548,hurt,107,548/hurt/107 571/hurt/107
+2,548,107,played,571,block,107,571/block/107 596/block/151
+2,548,107,cover_disabled_at_block,571,block,107,571/block/107 596/block/151
+2,571,107,played,596,block,151,596/block/151
+2,571,107,cover_disabled_at_block,596,block,151,596/block/151
+2,972,123,played,999,block,107,999/block/107 1022/block/107
+2,972,123,cover_disabled_at_block,998,counter,107,998/counter/107 1019/counter/260
+2,999,107,played,1022,block,107,1022/block/107 1047/hurt/151
+2,999,107,cover_disabled_at_block,1022,block,107,1022/block/107 1047/hurt/151
+2,1022,107,played,1047,hurt,151,1047/hurt/151
+2,1022,107,cover_disabled_at_block,1047,hurt,151,1047/hurt/151
+2,1689,107,played,1712,block,107,1712/block/107 1737/block/151
+2,1689,107,cover_disabled_at_block,1712,block,107,1712/block/107 1737/block/151
+2,1712,107,played,1737,block,151,1737/block/151
+2,1712,107,cover_disabled_at_block,1737,block,151,1737/block/151
+2,1871,123,played,1898,block,107,1898/block/107 1921/block/107
+2,1871,123,cover_disabled_at_block,1898,block,107,1898/block/107 1921/block/107
+2,1898,107,played,1921,block,107,1921/block/107
+2,1898,107,cover_disabled_at_block,1921,block,107,1921/block/107
+2,1921,107,played,1961,block,134,1961/block/134 1967/block/134 1971/block/134
+2,1921,107,cover_disabled_at_block,1961,block,134,1961/block/134 1967/block/134 1971/block/134
+2,2042,123,played,2066,block,107,2066/block/107
+2,2042,123,cover_disabled_at_block,2066,block,107,2066/block/107
+2,2066,107,played,2114,hurt,151,2114/hurt/151
+2,2066,107,cover_disabled_at_block,2114,hurt,151,2114/hurt/151
+2,2292,123,played,,none,,
+2,2292,123,cover_disabled_at_block,,none,,
+3,302,123,played,,none,,
+3,302,123,cover_disabled_at_block,332,block,108,332/block/108
+3,394,123,played,417,block,107,417/block/107 440/block/107
+3,394,123,cover_disabled_at_block,417,hurt,107,417/hurt/107 440/hurt/107
+3,417,107,played,440,block,107,440/block/107 465/block/151
+3,417,107,cover_disabled_at_block,440,block,107,440/block/107 465/block/151
+3,440,107,played,465,block,151,465/block/151
+3,440,107,cover_disabled_at_block,465,block,151,465/block/151
+3,894,123,played,916,block,107,916/block/107 939/block/107
+3,894,123,cover_disabled_at_block,916,hurt,107,916/hurt/107 939/hurt/107
+3,916,107,played,939,block,107,939/block/107 964/block/151
+3,916,107,cover_disabled_at_block,939,block,107,939/block/107 964/block/151
+3,939,107,played,964,block,151,964/block/151
+3,939,107,cover_disabled_at_block,964,block,151,964/block/151 998/counter/153
+4,2505,123,played,2527,block,107,2527/block/107 2550/block/107
+4,2505,123,cover_disabled_at_block,2527,hurt,107,2527/hurt/107 2550/hurt/107
+4,2527,107,played,2550,block,107,2550/block/107 2575/block/151
+4,2527,107,cover_disabled_at_block,2550,block,107,2550/block/107 2575/block/151
+4,2550,107,played,2575,block,151,2575/block/151
+4,2550,107,cover_disabled_at_block,2575,block,151,2575/block/151 2609/counter/153
+4,2664,123,played,2684,block,107,2684/block/107
+4,2664,123,cover_disabled_at_block,2684,block,107,2684/block/107
+4,2684,107,played,2732,hurt,151,2732/hurt/151
+4,2684,107,cover_disabled_at_block,2732,hurt,151,2732/hurt/151
+5,80,107,played,103,block,107,103/block/107 128/block/151
+5,80,107,cover_disabled_at_block,103,block,107,103/block/107 128/block/151
+5,103,107,played,128,block,151,128/block/151
+5,103,107,cover_disabled_at_block,128,block,151,128/block/151
+5,212,123,played,235,block,107,235/block/107 258/block/107
+5,212,123,cover_disabled_at_block,235,hurt,107,235/hurt/107 258/hurt/107
+5,235,107,played,258,block,107,258/block/107 283/block/151
+5,235,107,cover_disabled_at_block,258,block,107,258/block/107 283/block/151
+5,258,107,played,283,block,151,283/block/151 317/counter/153
+5,258,107,cover_disabled_at_block,283,block,151,283/block/151 317/counter/153
+5,378,123,played,425,hurt,107,425/hurt/107
+5,378,123,cover_disabled_at_block,402,hurt,107,402/hurt/107 425/hurt/107
+5,628,123,played,649,block,107,649/block/107 672/block/107
+5,628,123,cover_disabled_at_block,649,hurt,107,649/hurt/107 672/hurt/107
+5,649,107,played,672,block,107,672/block/107 697/block/151
+5,649,107,cover_disabled_at_block,672,block,107,672/block/107 697/block/151
+5,672,107,played,697,block,151,697/block/151
+5,672,107,cover_disabled_at_block,697,block,151,697/block/151 731/counter/153
+6,364,107,played,387,block,107,387/block/107 412/block/151
+6,364,107,cover_disabled_at_block,387,block,107,387/block/107 412/block/151
+6,387,107,played,412,block,151,412/block/151
+6,387,107,cover_disabled_at_block,412,block,151,412/block/151
+6,746,123,played,769,block,98,769/block/98
+6,746,123,cover_disabled_at_block,769,hurt,98,769/hurt/98
+7,59,123,played,81,block,107,81/block/107 104/block/107
+7,59,123,cover_disabled_at_block,81,hurt,107,81/hurt/107 104/hurt/107
+7,81,107,played,104,block,107,104/block/107
+7,81,107,cover_disabled_at_block,104,block,107,104/block/107 141/counter/134
+7,104,107,played,144,block,134,144/block/134 150/block/134
+7,104,107,cover_disabled_at_block,141,counter,134,141/counter/134 162/counter/260
+7,763,123,played,788,block,98,788/block/98 814/block/151
+7,763,123,cover_disabled_at_block,788,hurt,98,788/hurt/98 814/hurt/151
+7,951,123,played,998,hurt,107,998/hurt/107
+7,951,123,cover_disabled_at_block,975,hurt,107,975/hurt/107 998/hurt/107
+10,739,123,played,759,block,107,759/block/107 782/block/107
+10,739,123,cover_disabled_at_block,759,block,107,759/block/107 782/block/107
+10,759,107,played,782,block,107,782/block/107 807/block/151
+10,759,107,cover_disabled_at_block,782,block,107,782/block/107 807/block/151
+10,782,107,played,807,block,151,807/block/151
+10,782,107,cover_disabled_at_block,807,block,151,807/block/151
+10,1293,123,played,1314,block,107,1314/block/107 1337/block/107
+10,1293,123,cover_disabled_at_block,1314,hurt,107,1314/hurt/107 1337/hurt/107
+10,1314,107,played,1337,block,107,1337/block/107 1362/block/151
+10,1314,107,cover_disabled_at_block,1337,block,107,1337/block/107 1362/block/151
+10,1337,107,played,1362,block,151,1362/block/151
+10,1337,107,cover_disabled_at_block,1362,block,151,1362/block/151
