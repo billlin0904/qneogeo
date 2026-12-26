@@ -2,7 +2,7 @@
 
 這是 qneogeo 的訓練與回歸分支。大門保留 v1.6.1 的克拉克衝抓暗轉反擊，另外在可動中立加入按形態和氣量選擇的前跳 D。原版目錄未改。這次重訓的是獨立的跳 D 戰術 PPO。舊中立 CNN、反制 PPO 與起身策略沿用。
 
-- [配對規格](preregister.md) · [v1.6.1 基準](../v16_1/summary.md)
+- [實驗報告](summary.md) · [配對規格](preregister.md) · [v1.6.1 基準](../v16_1/summary.md)
 - [實戰控制器](omega_live.py) · [選招與觀察](neutral17.py) · [送鍵與停手](link17.py)
 - [距離與節奏](profiles.json) · [完整收益及均衡](jump17.json) · [PPO 權重](jump17.pt)
 - [控制器測試](test_jump17.py) · [離線檢查](verify17.py)
@@ -36,8 +36,10 @@ python -B verify17.py --recheck
 & ../fight17.ps1 batch17.py new 17
 python -B audit17.py base
 python -B audit17.py new
+python -B attempts17.py
 python -B report17.py
 ```
 
 配對以編號決定角色、座位、開局及種子，工作程序數量不影響正式配對。建表時若更改程序數，請隔離不同批次的 CSV。重播克拉克兩個分岔另用 `& ../fight17.ps1 highlights17.py`，需原錄影對應的 frames.csv 和兩份開局存檔。
+
 
