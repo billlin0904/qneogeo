@@ -1,0 +1,27 @@
+﻿name,owner,action,n
+神樂千鶴,chizuru,chizuru_block,823
+路卡爾,boss,boss_low,244
+Ω 路卡爾,boss,boss_low,219
+蕾歐娜,leona,leona_brake,148
+洛奇,lucky,lucky_low,122
+羅伯特,robert,robert_guard,86
+裏羅伯特,robert,robert_guard,80
+蔡寶奇,choi,choi_super_guard,76
+山崎龍二,act,act_guard,65
+路卡爾,boss,guard18_high,52
+神樂千鶴,chizuru,guard18_low,34
+Ω 路卡爾,boss,guard18_high,26
+蕾歐娜,exchange,leona_grab,12
+蕾歐娜,exchange,leona_chase,8
+克拉克,grapple,vs_throw_check,6
+蕾歐娜,exchange,guard18_low,5
+山崎龍二,exchange,fast_tenchi,5
+蕾歐娜,grapple,vs_throw_feint,5
+蕾歐娜,grapple,leona_brake,4
+蕾歐娜,leona,leona_high,3
+神樂千鶴,chizuru,ppo_jump_d,3
+蕾歐娜,grapple,vs_throw_hop,3
+八神庵,grapple,vs_throw_hop,2
+克里斯,grapple,vs_throw_bait_guard,1
+路卡爾,boss,boss_high,1
+Ω 路卡爾,boss,boss_high,1

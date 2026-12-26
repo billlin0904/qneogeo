@@ -1,0 +1,10 @@
+logs/
+runs/
+pilot*/
+human/
+smoke/
+grid/
+__pycache__/
+*.state
+*.log
+sound-*/

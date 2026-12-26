@@ -1,0 +1,154 @@
+{
+  "main": {
+    "n": 5100,
+    "v17": 4190,
+    "v18": 4250,
+    "delta_pp": 1.17647,
+    "gained": 217,
+    "lost": 157,
+    "touched": 1747,
+    "mid": 1174,
+    "low": 1833,
+    "follow": 443,
+    "less": 766,
+    "more": 8,
+    "cost17": 8333,
+    "cost18": 1956
+  },
+  "ci": [
+    0.41176470588235287,
+    1.96078431372549
+  ],
+  "p": 0.0022392622439881284,
+  "split": [
+    {
+      "n": 2550,
+      "v17": 2113,
+      "v18": 2142,
+      "delta_pp": 1.13725,
+      "gained": 112,
+      "lost": 83,
+      "touched": 876,
+      "mid": 574,
+      "low": 890,
+      "follow": 208,
+      "less": 384,
+      "more": 4,
+      "cost17": 4076,
+      "cost18": 863
+    },
+    {
+      "n": 2550,
+      "v17": 2077,
+      "v18": 2108,
+      "delta_pp": 1.21569,
+      "gained": 105,
+      "lost": 74,
+      "touched": 871,
+      "mid": 600,
+      "low": 943,
+      "follow": 235,
+      "less": 382,
+      "more": 4,
+      "cost17": 4257,
+      "cost18": 1093
+    }
+  ],
+  "time": [
+    131,
+    134
+  ],
+  "outcomes": [
+    {
+      "W": 4190,
+      "L": 903,
+      "D": 7
+    },
+    {
+      "W": 4250,
+      "L": 841,
+      "D": 9
+    }
+  ],
+  "frames": [
+    9382738,
+    9438353
+  ],
+  "improve": 28,
+  "regress": 12,
+  "seq": 816,
+  "paired": 353,
+  "leaks": 3,
+  "first": [
+    {
+      "first": "mid",
+      "n": 644,
+      "v17": 482,
+      "v18": 504,
+      "delta_pp": 3.41615,
+      "gained": 76,
+      "lost": 54,
+      "touched": 644,
+      "mid": 1009,
+      "low": 182,
+      "follow": 317,
+      "less": 248,
+      "more": 6,
+      "cost17": 2017,
+      "cost18": 401
+    },
+    {
+      "first": "low",
+      "n": 1103,
+      "v17": 801,
+      "v18": 839,
+      "delta_pp": 3.44515,
+      "gained": 141,
+      "lost": 103,
+      "touched": 1103,
+      "mid": 165,
+      "low": 1651,
+      "follow": 126,
+      "less": 518,
+      "more": 2,
+      "cost17": 6316,
+      "cost18": 1555
+    },
+    {
+      "first": "second_or_more",
+      "n": 193,
+      "v17": 142,
+      "v18": 146,
+      "delta_pp": 2.07254,
+      "gained": 25,
+      "lost": 21,
+      "touched": 193,
+      "mid": 283,
+      "low": 68,
+      "follow": 288,
+      "less": 133,
+      "more": 0,
+      "cost17": 670,
+      "cost18": 36
+    },
+    {
+      "first": "no_change",
+      "n": 3353,
+      "v17": 2907,
+      "v18": 2907,
+      "delta_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "touched": 0,
+      "mid": 0,
+      "low": 0,
+      "follow": 0,
+      "less": 0,
+      "more": 0,
+      "cost17": 0,
+      "cost18": 0
+    }
+  ],
+  "active_forms": 49,
+  "omega": 121
+}

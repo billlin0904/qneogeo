@@ -1,0 +1,5 @@
+﻿key,n,triggered,changed,crossed,cross_hurt18,cross_hurt19,cross_save,hurt18,hurt19,block18,block19,save,evade,regress,new_hit,kept,bypass,none_block,none_none,remain,loss18,loss19,median_lead_to_cross,median_save_lead_to_hit
+A,2448,523,237,646,19,5,14,37,9,1854,1878,28,0,0,0,1847,7,3,554,9,155,38,2,3.0
+B,2448,384,144,582,10,3,6,26,3,1812,1831,22,1,0,0,1807,5,2,608,3,123,14,2,3.0
+C,2448,600,357,601,19,0,19,37,1,1821,1841,35,1,0,0,1805,16,1,589,1,325,12,2,4
+D,3672,656,307,703,36,1,34,52,1,2798,2839,49,2,0,0,2788,10,2,820,1,476,8,2,3

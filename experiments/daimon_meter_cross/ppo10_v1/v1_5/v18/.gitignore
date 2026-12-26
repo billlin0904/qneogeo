@@ -1,0 +1,6 @@
+logs/
+runs/
+__pycache__/
+*.state
+*.log
+sound-*/

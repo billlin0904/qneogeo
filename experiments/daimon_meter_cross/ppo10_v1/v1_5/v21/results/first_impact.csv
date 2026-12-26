@@ -1,0 +1,11 @@
+﻿group,n,delta,old_grab,new_grab,old_miss,new_miss,old_loss,new_loss,old_dealt,new_dealt,old_jab,new_jab
+brake,1,0,1,0,0,0,0,0,0,0,0,0
+lift_brake,1860,117,4,676,0,528,2248,2640,782,142,2,2
+lift_brake_mid,520,14,0,230,0,190,742,869,122,32,0,0
+lift_brake_near,1340,103,4,446,0,338,1506,1771,660,110,2,2
+lift_delay,5,1,0,0,0,0,4,4,0,0,0,5
+lift_skip,47,0,1,12,0,1,18,170,34,41,0,0
+lift_skip_mid,34,-1,1,9,0,1,13,127,9,0,0,0
+lift_skip_near,13,1,0,3,0,0,5,43,25,41,0,0
+other,153,15,1,0,0,0,135,162,155,105,0,0
+special,254,12,0,2,0,0,130,134,43,90,0,0

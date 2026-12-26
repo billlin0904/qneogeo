@@ -1,0 +1,5 @@
+# Preserve the exact bytes checked by the frozen experiment manifests.
+v18/** -text
+v19/** -text
+v20/** -text
+v21/** -text

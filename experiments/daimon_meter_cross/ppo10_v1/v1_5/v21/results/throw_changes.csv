@@ -1,0 +1,9 @@
+﻿round,kind,point,start,gap_start,old_act,v20,v21,diff_frame,diff_gap,kyo_act,daimon_act,v20_action,v21_action,v20_button,v21_button,v20_loss6,v20_loss16,v20_loss30,v20_dealt30,v20_jab_stuffed,v20_grab,v20_miss,v20_act51,v20_cross_after_ab,v20_punish,v20_punish_damage,v21_loss6,v21_loss16,v21_loss30,v21_dealt30,v21_jab_stuffed,v21_grab,v21_miss,v21_act51,v21_cross_after_ab,v21_punish,v21_punish_damage,v19_loss6,v19_loss16,v19_loss30,v19_dealt30,v19_jab_stuffed,v19_grab,v19_miss
+2,throw,1983,1973,32,194,none,miss,1980,48,2,0,v20_brake,tenchi,160,66,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,11,0,0,0,0,0,0,3,0,0,0,11
+14,throw,109,99,83,194,none,miss,106,83,17,0,v20_brake,tenchi,128,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,11
+15,throw,618,608,32,194,none,miss,615,71,19,0,v20_brake,tenchi,96,130,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,0,11,0,0,0,0,0,0,7,0,0,0,11
+18,throw,809,799,36,194,none,miss,806,38,21,0,v20_brake,tenchi,160,66,0,0,10,0,0,0,0,0,0,0,0,0,0,10,0,0,0,11,0,0,0,0,0,0,10,0,0,0,11
+27,throw,1053,1043,58,194,none,miss,1050,82,90,27,v20_brake,tenchi,160,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,11
+28,throw,1692,1682,42,194,none,miss,1689,48,3,0,v20_brake,stock_throw,64,130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,11
+33,throw,1241,1231,90,155,grab,none,1237,87,1,28,tenchi,v20_brake,66,160,0,0,0,0,0,11,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0
+36,throw,298,288,50,155,none,grab,294,72,88,27,v20_brake,tenchi,160,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,11,0
