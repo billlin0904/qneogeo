@@ -1,0 +1,7 @@
+original {'grab': 8, 'jumpD': 40, 'jumpD_hit': 8, 'farD': 26, 'farD_hit': 18, 'head': 21, 'head_hit': 15} updated {'grab': 3, 'farD': 22, 'farD_hit': 19, 'jumpD': 46, 'jumpD_hit': 7, 'head': 22, 'head_hit': 18, 'rush': 2, 'hold': 7}
+tested 3190 3134
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 1.699s
+
+OK
