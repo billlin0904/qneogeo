@@ -1,0 +1,9 @@
+{
+  "verified": 17568,
+  "discrepancies": 0,
+  "examples": [],
+  "nash_games": 8,
+  "duality": 2.220446049250313e-16,
+  "risk_trials": 4000,
+  "max_loss": 1.5000000000000004
+}

@@ -1,0 +1,109 @@
+{
+ "bootstrap": 5000,
+ "calibration": "dfd65126d862c7f4c6b221b22645b781a1182268f1e00cfac4e20e4d50fa772c",
+ "columns": [
+  "stand",
+  "crouch",
+  "jump",
+  "jab",
+  "dp_a",
+  "dp_c",
+  "front_roll",
+  "back_roll",
+  "late_jab",
+  "fuzzy"
+ ],
+ "exogenous": [
+  [
+   "63400841dd17fd51842734e1409873b4311b236261f7de80f9b66496895d9441",
+   "408c483a0ad30634aeddb87bd76168f48f6253732f65bc4eb00b2c72185aa583",
+   "b6de511ec210d1d15f59b9b9401d3e4b158db8f9a98ea93f1df4b4175a742a69",
+   "3745b707e7e450fc8018be3c35dfc0dbde18eb6df1dbd4e0235e03431c013e82"
+  ],
+  [
+   "29668f8e43c98b522a7353da9e460911852c306a788dc7f22095c5278deee12f",
+   "942fc3bc8b93d15f53806e864b4dfe9383cba4b6438f87e44b1001576e883531",
+   "f7849fc1fedd5cfc01f0cad108321656544d47868f464510eefc42d002245df4",
+   "9417849a6ce2db4bf56dac6eb7859a3dffa7da542dc93754a17d439492a62d13"
+  ],
+  [
+   "04bf070a1d555afa98f5afe899bea2abe4b8fa410e2087818a753572d67e7fbe",
+   "ff3216f357f6b0ba7079eeea9f6a7e75a6b87f923188741942bdf40935d600d4",
+   "50689c1c3ff4832a48d80acb7aff11f883232f4a11d8268ec0dd77a1de81bba3",
+   "be5ce56abdd1c97306318295acbc78689703491fcadaae70524d4ce5ec2724a7"
+  ],
+  [
+   "dd5403a2f741b80c3c7bae4cd6cf3958a39f1df7f5adf784393eca5e39f35ca3",
+   "fb62f63ee35bfa4389166fb387fb4b8f5d825005b4d72b6061490eab9d7114c2",
+   "092028c290cea9c5849010a42cb7b3fc42012264ab9cc8a8f2e0ec232879f8c7",
+   "ff8f560df6771462dd2c0bf36b69a68eaeefac0e1142a612f6d3cddc37bcfb75"
+  ],
+  [
+   "959d11ff117c1f460235c570747255132d21e24be544f8744cfe29fc6c7ef36d",
+   "76733bfb26614360c35d8433f6e1e08d06cc54ecaf5a2b9cfaf35fb1fb14bdbc",
+   "f965fa0cc35be0f45a2e66cfe18cdf038fd8bd8cabe94257e9b29716014210e6",
+   "36708de77da4d280600758a3d95dce8f5a0d1b9f5eac89946d0cd8dd8e1a1978"
+  ]
+ ],
+ "hashes": {
+  "ab_routes.py": "1fc7cb0a5eb5d180c4ff509058789347e8991af688d617ed02c50cf4ec4d6cbb",
+  "calibration_v3.py": "5ea5a4bc27a10cd335150f587eac164c89745afa9d4bb56218a44bf529384387",
+  "common.py": "0bde18465cc0158d6a6db8225163f2f6f494dc5c88b7c20e7df7dacf74a98264",
+  "evaluate_v3.py": "95b90f065d1976ada6257d79ee5e88de1ca8209329b7a934826ccbe6ccad878f",
+  "fbneo_libretro.dll": "a37453e9d71187cb4aa6589ed1d2c5e3d92a9726992fad4e94f344da0aa04783",
+  "fresh/protocol.md": "062691f690bd2639b0a2bc666bc79679b9ecfdafd9fd953889c40e645cc235f5",
+  "gate_criteria.md": "ef98791be4aba0e86e00b210d8150469bf03068bfef18c300fe582ab2f2193a2",
+  "guard-policy.pt": "cbe53862aa45a736fdc4e8eba110c40ad1974e5de937bdc1ba0df78d205b066c",
+  "iori_live_stage3.py@bc05548": "ae363a1ba57f9f13a366104a6efa30be3218fad4795a0399a7cca0de9812b4db",
+  "lock.py": "1f0b689b0bc064fe1882863aca5ede2ba8f64a8fcc29e75f038dd302ad2a8bab",
+  "lp_gate.py": "2fcfa3586e10e6e3bd709678fd948561277a7a2a0ebb1b01475d59f04b2e887c",
+  "normal_routes.py": "943524ef0a330517a582f61d1d5998e47f45e1d9366ce486714bdda167fa1d1f",
+  "ordinary_trial.py": "528874cfb2cbb3c1bb29a6398d947801c2e9c80c28182d45042a3322785ec300",
+  "pilot.py": "8ea2053a51b97ddfa7f0aad38da83d81c877f0414e29c3415b8285b8a5a6c6f4",
+  "play_iori_arcade.py": "fe5b1d61dc70b2982730c2b6a2f109b22d48ed9795f073bb15c742e2342bf8cf",
+  "policy.pt": "7dcf6383c69ead4d1ee16d3c04b46dd4496871f381876c175b5023521a3cf292",
+  "protocol.md": "4c6e44c5a4269e828f15abfb8ed5d80950094d86021121d980a86b62d7c6c02e",
+  "reactions.py": "edcfe10b5a8dc7c42c669d070e88e47356b28e266be103271c956112f828618c",
+  "schedule.py": "67d485c26b20f01ffdd4459fc7776ceb796654da452ec325491fdf2972d066a5",
+  "screens.py": "0992d0e4b1de382de0ab52a1bf1100c3e50f8b8f4cd15ef2f71ff6e6be2c95ff",
+  "spacing.py": "99cc707fed1ecd512370830c37a469e9b5206583f24772809fbd4c8b1994c970",
+  "stats_v3.py": "30ca8b8a65e3c29c5f007a5530d87f6a28a97714cc5967afa8fd600666f98f65",
+  "terminal_core.py": "3bc762b93eaf7d5578390fc66809ae507e7aed65868e6c88039df256629eba7d",
+  "terminal_fast.py": "f5d15847bc7ca8c2f2a83535626353c3030d849a635d9f2a1cbb1e40b0e88420",
+  "terminals.py": "09ea0317fc962102a28286cb47136f2257d392d85d1ad0a99fd18fae7dc98c0c"
+ },
+ "holdout": "abfc8b71fc4322c5ecbff398c4ac3e3d33d30260f8d843d48d623f3a32aa5f3d",
+ "manifest": "fb4f91cb19b8baccaa81a0ac7f31f8dcd056390e535c2d7c635b651da7709096",
+ "plans": {
+  "ab": [
+   "ab_dash",
+   "ab_brake",
+   "ab_wave"
+  ],
+  "normal": [
+   "low",
+   "hop_c",
+   "throw",
+   "bait",
+   "hop_d",
+   "empty_low",
+   "yuri",
+   "early_throw"
+  ]
+ },
+ "stage2_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "stage3_seeds": [
+  4319813,
+  5319813
+ ],
+ "training": "dcf1e04d370dec55dca490bc75fe64288dea892f7474e2465ad44447dc55fced"
+}

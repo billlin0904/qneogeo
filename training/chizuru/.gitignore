@@ -1,0 +1,5 @@
+__pycache__/
+*.state
+*.log
+scratch/
+runs/

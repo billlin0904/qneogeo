@@ -1,0 +1,7 @@
+__pycache__/
+*.log
+check01/
+R03/*/native_iori/
+R03/*/bayes.jsonl
+R03/*/iori.jsonl
+reports/*/winrate.csv

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>神樂對東丈 · 同局面分岔</title>
+<style>
+:root{color-scheme:dark;--old:#ff8479;--new:#75e3c8;--gold:#fed684;--line:#333740;--soft:#bebfc4}
+*{box-sizing:border-box}body{margin:0;background:#0c0e12;color:#faf7ec;font:16px/1.5 "Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:18px 3% 32px}.row,header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{padding-bottom:12px;border-bottom:1px solid var(--line)}h1,p{margin:0}h1{font-size:23px}
+small,#note,footer{font-size:14px;color:var(--soft)}small{font-family:Consolas,monospace;letter-spacing:1px;color:var(--gold)}
+.sides{display:grid;grid-template-columns:1fr 1fr}.side{display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px 10px;padding:8px 12px;font-size:16px;background:#191b20}
+.side:nth-child(2){border-left:1px solid var(--line)}.old{color:var(--old)}.new{color:var(--new)}strong{font-size:18px}
+.side span{font-size:14px;color:#e7e7e8}button,select{max-width:100%;color:inherit;background:#191c22;border-radius:5px;border:1px solid #484b55;padding:6px 10px;font:inherit;cursor:pointer}
+button:focus-visible,button:hover,select:focus-visible{border-color:var(--gold);color:var(--gold)}
+#play{font-weight:bold;color:#131310;background:var(--gold);min-width:102px}
+canvas{width:100%;display:block}#picture{image-rendering:pixelated}#chart{height:93px;background:#111419;cursor:crosshair}
+.frame{color:var(--gold);font:bold 18px Consolas,monospace}.controls{padding:9px 0}.controls>div{display:flex;align-items:center;gap:6px}
+input{margin:0;width:100%;accent-color:var(--gold);display:block;cursor:ew-resize}
+#note{margin:10px 0;font-size:16px;color:#eee}#note em{font-style:normal;color:var(--gold)}
+footer{margin-top:12px;padding-top:9px;border-top:1px solid var(--line)}a{color:var(--gold)}
+@media(max-width:700px){.side{font-size:14px;padding:5px 7px}.side span{font-size:12px}h1{font-size:20px}strong{font-size:15px}#note{font-size:14px}.controls>div{flex-wrap:wrap}button,select{font-size:14px}}
+</style>
+<main>
+<header>
+  <div><small>KOF ’98　 /　 LEVEL 8　 /　 F + 90</small><h1>神樂對東丈　被擋之後，還要按嗎？</h1></div>
+  <select aria-label="分岔局面" id="case"></select>
+</header>
+<p id="note"></p>
+<div class="sides">
+  <div class="side old"><b>舊版　v0.3+R</b><strong id="oldHp"></strong></div>
+  <div class="side new"><b>新版　v0.3+G</b><strong id="newHp"></strong></div>
+</div>
+<canvas id="picture" width="608" height="224" aria-label="舊版和新版同一幀的遊戲畫面"></canvas>
+<div class="sides">
+  <div class="side old"><b id="oldKey"></b><span id="oldAct"></span></div>
+  <div class="side new"><b id="newKey"></b><span id="newAct"></span></div>
+</div>
+<div class="row controls">
+  <div><button id="play">播放 ¼ 倍</button><button id="prev" aria-label="往前一幀">−1 F</button><button id="next" aria-label="往後一幀">+1 F</button><span class="frame" id="frame"></span></div>
+  <div id="jumps"></div>
+</div>
+<canvas id="chart" aria-label="兩版神樂的血差估計勝率，點擊可定位"></canvas>
+<input type="range" min="0" max="90" value="0" step="1" id="slider" aria-label="相對幀數">
+<footer>
+  <div>神樂的血差估計勝率　<span class="old">舊版虛線</span>　<span class="new">新版實線</span>　·　← → 逐幀</div>
+  <a href="../paired.csv">全部分岔數據</a>
+  <p>從相同存檔分岔，東丈由遊戲 CPU 即時應對。勝率只依當幀血差估算，兩條線重疊表示預估相同。顯示實際送鍵，方向以螢幕為準。</p>
+</footer>
+</main>
+<script>
+const cases=/*EVIDENCE*/;
+const by=id=>document.getElementById(id),sel=by('case'),pic=by('picture'),chart=by('chart');
+const names={98:'近 C',99:'遠 C',106:'下 C',169:'玉響'};
+const kind=c=>c.kind==='far'?'遠距玉響起手':names[c.act]+' 被擋';
+const key=k=>[[16,'↑'],[32,'↓'],[64,'←'],[128,'→'],[1,'A'],[256,'B'],[2,'C'],[512,'D']].filter(([v])=>v&k).map(([,s])=>s).join(' ')||'放開';
+for(const c of cases)sel.add(new Option('第 '+c.game+' 局　F'+c.local_frame+'　'+kind(c)+'　損血 '+c.old_loss+' → '+c.new_loss,c.global_frame));
+let state,sheet,at=0,timer=null;
+const local=()=>state.local_frame-Number(state.kind==='far');
+function stop(){clearInterval(timer);timer=null;by('play').textContent='播放 ¼ 倍'}
+function show(t){
+  at=Math.max(0,Math.min(90,t)); by('slider').value=at;
+  by('frame').textContent='F'+(local()+at)+'　+'+at;
+  if(sheet.naturalWidth)pic.getContext('2d').drawImage(sheet,(at%7)*pic.width,Math.floor(at/7)*pic.height,pic.width,pic.height,0,0,pic.width,pic.height);
+  for(const k of ['old','new']){
+    const [h,o,a,b,d,p,v]=state[k][at];
+    by(k+'Hp').textContent='神樂 '+h+'　東丈 '+o+'　'+v.toFixed(1)+'%';
+    by(k+'Key').textContent='輸入　'+key(p);
+    by(k+'Act').textContent='動作 '+(names[a]||a)+' / '+b+'　距離 '+d;
+  }
+  graph();
+}
+function graph(){
+  const W=chart.clientWidth,H=chart.clientHeight,r=window.devicePixelRatio||1;
+  chart.width=W*r;chart.height=H*r;
+  const g=chart.getContext('2d');g.scale(r,r);
+  const ys=state.old.concat(state.new).map(a=>a[6]),low=Math.max(0,Math.floor((Math.min(...ys)-3)/5)*5),high=Math.min(100,Math.ceil((Math.max(...ys)+3)/5)*5);
+  const x=t=>t*(W-8)/90+4,y=p=>H-12-(H-24)*(p-low)/(high-low);
+  g.font='13px Consolas';g.textBaseline='middle';g.strokeStyle='#4a4e58';g.fillStyle='#c8ccd5';
+  for(const p of [low,high,...(low<50&&high>50?[50]:[])]){
+    g.fillText(p+'%',6,y(p));g.beginPath();g.moveTo(47,y(p));g.lineTo(W,y(p));g.stroke();
+  }
+  for(const k of ['new','old']){
+    g.strokeStyle=k==='old'?'#ff8479':'#75e3c8';g.lineWidth=2.4;g.setLineDash(k==='old'?[6,6]:[]);
+    g.beginPath();state[k].forEach((a,i)=>{if(i)g.lineTo(x(i),y(state[k][i-1][6]));g.lineTo(x(i),y(a[6]))});g.stroke();
+  }
+  g.setLineDash([]);g.strokeStyle='#ffda80';g.lineWidth=1.3;g.beginPath();g.moveTo(x(at),0);g.lineTo(x(at),H);g.stroke();
+}
+function seek(f){stop();show(f)}
+function select(){
+  stop();state=cases.find(c=>c.global_frame===Number(sel.value));sheet=new Image();
+  const s=state,main=s.global_frame===34962;
+  pic.width=s.width;pic.height=s.height;
+  sheet.onload=()=>show(at);sheet.src=s.picture;
+  const marks=by('jumps');marks.replaceChildren();
+  function mark(t,l){let b=document.createElement('button');b.textContent=l;b.onclick=()=>seek(t);marks.append(b)}
+  mark(0,s.kind==='far'?'出手前':'被擋');
+  const diff=s.old.findIndex((a,i)=>a[5]!==s.new[i][5]);
+  if(diff>0)mark(diff,main?'多按近 C':'按鍵分歧');
+  const loss=s.old.findIndex((a,i)=>a[0]<s.old[0][0]||s.new[i][0]<s.new[0][0]);
+  if(loss>0&&loss!==diff)mark(loss,'首次損血');
+  mark(90,'看結果');
+  by('note').innerHTML=main?'<em>你截圖的這一手</em>　F1581 舊版按 C，8 幀後被打，兩次共掉 20 HP。新版往後退，東丈也改了動作，神樂保住 54 HP。':
+    '<em>'+kind(s)+'</em>　90 幀內神樂損血 '+s.old_loss+' → '+s.new_loss+' HP，打出的傷害 '+s.old_damage+' → '+s.new_damage+' HP。'+
+    (s.old_damage>s.new_damage?'這次收手也放棄了攻擊機會。':s.old_loss<s.new_loss?'這次收手多損血。':'');
+  show(main?48:0);
+}
+sel.onchange=()=>{location.hash=sel.value};
+function openCase(){sel.value=cases.some(a=>a.global_frame===Number(location.hash.slice(1)))?location.hash.slice(1):'34962';select()}
+window.onhashchange=openCase;window.onresize=graph;
+by('slider').oninput=e=>seek(Number(e.target.value));
+by('prev').onclick=()=>seek(at-1);by('next').onclick=()=>seek(at+1);
+chart.onclick=e=>seek(Math.round((e.offsetX-4)*90/(chart.clientWidth-8)));
+by('play').onclick=()=>{if(timer)return stop();if(at===90||at===48&&state.global_frame===34962)show(0);by('play').textContent='暫停';timer=setInterval(()=>{show(at+1);if(at===90)stop()},1000/15)};
+document.addEventListener('keydown',e=>{if(e.target===sel||e.target===by('slider'))return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(at+(e.key==='ArrowLeft'?-1:1))}});
+openCase();
+</script>
+</html>

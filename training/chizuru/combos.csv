@@ -1,0 +1,11 @@
+id,starter,commands,meter,position,reference
+low_dp,2B,2B 2A 623A,0,close,jp+cn
+quick,2C,2C 236A,0,near,properties
+mid_clone,2C,2C 6A 63214D~D,0,close,jp
+kick_clone,5D,5D 6A 63214D~D,0,close,jp
+wall_clone,2C,2C 6A 63214A~A 214C,0,corner,jp
+low_seal,2B,2B 2A 2141236A,1,close,jp+cn
+seal,2C,2C 6A 2141236A,1,close,jp
+wall_seal,5D,5D 6A 63214A~A 2141236A,1,corner,cn
+formation,5D,5D 6A 236236D jC 5D jC 5CD,1,mid,jp
+slide,3B,3B 2C 6A 2141236A,1,tip,properties
