@@ -1,0 +1,17 @@
+{
+ "delays": [
+  5,
+  37,
+  32,
+  14,
+  91
+ ],
+ "old": [
+  "G:\\CodexOutputs\\kof98\\fc_team8\\run01",
+  "G:\\CodexOutputs\\kof98\\fc_team8\\lane2\\attempt",
+  "G:\\CodexOutputs\\kof98\\fc_team8\\lane3\\attempt",
+  "G:\\CodexOutputs\\kof98\\fc_team8\\lane4\\attempt",
+  "G:\\CodexOutputs\\kof98\\fc_team8\\lane5\\attempt"
+ ],
+ "unit": "full fresh CPU arcade run, no continue"
+}

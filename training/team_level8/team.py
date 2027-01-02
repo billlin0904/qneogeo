@@ -76,6 +76,7 @@ class Team:
         self.reset=True
         self.reply=AfterGuard(self.who)
         self.frame=0
+        if getattr(self,'adapt',None):self.adapt.enter(n)
         if self.who==15:
             self.height=HeightGuard()
             self.c=GuardDriver(m,self.book)
@@ -91,11 +92,22 @@ class Team:
         if first or a.outcome:
             self.log_reply('send' if first else 'result',a.active if first else a.outcome)
         if a.events and a.events[-1]['block']==self.frame-1:self.log_reply('block',a.events[-1])
+        label=a.label
+        if getattr(self,'adapt',None):
+            busy=False
+            if self.who==15:
+                d=self.c
+                busy=bool(d.follow or d.chain or d.ten_game or d.wake or d.cover_due or d.cover
+                          or d.forced or d.current and d.current.name not in ('block_low','block_high','walk','dash'))
+            decision=self.adapt.next(m,self.frame,locked=force is not None or bool(a.block or a.active or a.hold),busy=busy)
+            if decision is not None:
+                force,label=decision,self.adapt.label
+                if self.who==15 and self.adapt.move.tick==1:self.c.arm('')
         if self.who!=15:
             k,tag=self.workers[self.who].key(m,self.round if self.reset else 0,force)
             self.reset=False
             if force is not None:
-                k,tag=force,a.label
+                k,tag=force,label
             m.step(k)
         else:
             d=self.c
@@ -103,7 +115,7 @@ class Team:
             if first:d.arm('')
             k=d.poll() if force is None else force
             if force is not None:
-                d.name=a.label
+                d.name=label
                 d.last_choice=d.frames
             motion=d.current is not None and d.current.name not in ('block_low','block_high')
             locked=force is not None or motion or bool(d.follow or d.chain)

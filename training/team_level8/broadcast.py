@@ -120,7 +120,7 @@ def run_game(dest,m,team,audio):
                 pg.quit()
 
 
-def match(dest,m,team,screen,log):
+def match(dest,m,team,screen,log,delay=0):
     hud=HUD()
     frames=csv.writer(log)
     frames.writerow('frame stage round round_frame who cpu p1 p2 hp opp_hp my_act opp_act gap meter combo action score_1 score_2 clock_bcd'.split())
@@ -134,10 +134,10 @@ def match(dest,m,team,screen,log):
     status='選單與選角'
     r=m.r
     result=[]
-    keys=menu(KEYS)
+    keys=[0]*delay+menu(KEYS)
     marks={len(menu(KEYS[:16])):'expert',len(menu(KEYS[:22])):'team',1910:'lineup',2040:'order'}
     while after is None or after>0:
-        if any(e.type==pg.QUIT or (e.type==pg.KEYDOWN and e.key==pg.K_ESCAPE) for e in pg.event.get()):
+        if screen is not None and any(e.type==pg.QUIT or (e.type==pg.KEYDOWN and e.key==pg.K_ESCAPE) for e in pg.event.get()):
             print('VIEWER STOP',flush=True)
             return
         if after is None and not active and F>len(keys)+180 and F-last_end>155 and ready(m):
@@ -160,7 +160,7 @@ def match(dest,m,team,screen,log):
             status='團體戰進行中'
             start_hp=m.sample()[:2]
             print('START',stage,round_id,who,cpu,start_hp,F,'boss',boss,flush=True)
-        screen.audio.pcm.clear()
+        if screen is not None:screen.audio.pcm.clear()
         if (playing:=active):
             k,tag=team.step(m)
             rf+=1
@@ -197,10 +197,12 @@ def match(dest,m,team,screen,log):
                 raise RuntimeError('No playable round after transition')
         F+=1
         frames.writerow([F,stage,round_id,rf if playing else 0,who,cpu,k,0,h,q,x,y,gap,stock,combo,tag if playing else '',won,lost,r[0xa83b]])
-        img=hud.image(m,F,stage,who,cpu,won,lost,status,rf,h,q,x,tag,combo,stock,active,round_id)
-        screen.present(img)
-        if F in marks or playing and (rf==80 or not active):
-            cv2.imwrite(str(dest/(marks.get(F,f'f{F:06}')+'.png')),img)
+        if screen is not None:
+            img=hud.image(m,F,stage,who,cpu,won,lost,status,rf,h,q,x,tag,combo,stock,active,round_id)
+            screen.present(img)
+            if F in marks or playing and (rf==80 or not active):
+                cv2.imwrite(str(dest/(marks.get(F,f'f{F:06}')+'.png')),img)
         if F%120==0:log.flush()
-    cv2.imwrite(str(dest/'last.png'),img)
+    if screen is not None:cv2.imwrite(str(dest/'last.png'),img)
     print('STOP',F,stage,won,lost,flush=True)
+    return result

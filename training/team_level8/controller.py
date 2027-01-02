@@ -156,6 +156,18 @@ class Daimon:
         self.log.close()
 
 
+def read_packet(stream,size,allow_eof=False):
+    # A Windows pipe can return less than requested even in blocking mode.
+    data=stream.read(size)
+    if len(data)==size or (not data and allow_eof):return data
+    buf=bytearray(data)
+    while len(buf)<size:
+        part=stream.read(size-len(buf))
+        if not part:raise EOFError(f'truncated input: {len(buf)} of {size}')
+        buf.extend(part)
+    return bytes(buf)
+
+
 def loop():
     source=sys.stdin.buffer
     reply=sys.stdout.buffer
@@ -166,12 +178,12 @@ def loop():
     reply.write(b'READY');reply.flush()
     try:
         while True:
-            header=source.read(10)
+            header=read_packet(source,10,allow_eof=True)
             if not header:break
             reset,w,h,stride,override=struct.unpack('<5H',header)
             if reset:player.reset(reset)
-            ram=source.read(65536)
-            pic=SimpleNamespace(data=source.read(h*stride),width=w,height=h,pitch=stride) if w else None
+            ram=read_packet(source,65536)
+            pic=SimpleNamespace(data=read_packet(source,h*stride),width=w,height=h,pitch=stride) if w else None
             button,label=player.key(ram,pic,None if override==65535 else override)
             reply.write(struct.pack('<H94s',button,str(label).encode()[:94]));reply.flush()
     finally:

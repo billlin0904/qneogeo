@@ -1,0 +1,11 @@
+﻿version,run,delay,frames,rounds,wins,draws,stage,clear,supers,abc,cd,ab,choices,updates,audit,replayed
+原版,1,5,39442,13,8,0,3,False,4,0,2,0,0,0,pass,True
+原版,2,37,42638,13,7,0,3,False,3,0,4,0,0,0,pass,False
+原版,3,32,86256,27,19,0,7,True,10,0,1,0,0,0,pass,True
+原版,4,14,27227,8,4,0,2,False,3,0,0,0,0,0,pass,False
+原版,5,91,71274,24,14,0,6,False,6,0,2,0,0,0,pass,False
+氣量版,1,5,57695,20,13,0,5,False,2,5,12,0,33,29,pass,True
+氣量版,2,37,16975,5,2,0,1,False,0,3,3,0,7,7,pass,True
+氣量版,3,32,16458,5,2,0,1,False,0,2,4,1,10,10,pass,True
+氣量版,4,14,62007,23,14,0,6,False,3,10,7,0,32,25,pass,True
+氣量版,5,91,40426,13,8,0,3,False,0,4,7,0,25,22,pass,True

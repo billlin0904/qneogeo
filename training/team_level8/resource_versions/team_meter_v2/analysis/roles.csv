@@ -1,0 +1,13 @@
+﻿arm,role,loops,clear,rounds,wins,uses,hit,costs,last_costs,windows,dry,converted,n,bayes,positive,cap,choices,last,confirm_cast
+base,八神,11,4,77,29,10,10,"{'super': 10, 'AB': 1, 'other': 1}",{'super': 8},105,49,10,0,0,0,0,{},{},0
+base,大門,11,4,96,65,42,39,"{'CD': 14, 'super': 42, 'ABC': 1, 'AB': 1}","{'super': 12, 'CD': 4, 'ABC': 1, 'AB': 1}",42,4,37,0,0,0,0,{},{},0
+base,神樂,11,4,44,37,37,36,{'super': 37},{'super': 2},21,0,21,0,0,0,0,{},{},0
+revised,八神,11,1,61,27,2,2,"{'CD': 63, 'super': 2, 'ABC': 6}","{'CD': 63, 'super': 2, 'ABC': 6}",91,80,2,143,130,111,0,"{'cd': 63, 'bank': 54, 'finish': 20, 'abc': 6}","{'defend/cd': 63, 'space/bank': 44, 'close/finish': 20, 'defend/bank': 10, 'space/abc': 6}",0
+revised,大門,11,1,73,60,12,11,"{'super': 12, 'ABC': 25, 'CD': 16}","{'super': 12, 'ABC': 25, 'CD': 16}",25,8,12,97,66,64,0,"{'bank': 36, 'finish': 22, 'abc': 22, 'cd': 17}","{'space/bank': 35, 'close/finish': 22, 'space/abc': 22, 'defend/cd': 17, 'close/bank': 1}",0
+revised,神樂,11,1,19,9,2,2,"{'ABC': 22, 'AB': 4, 'super': 2, 'CD': 3}","{'ABC': 21, 'AB': 4, 'super': 2, 'CD': 3}",6,4,2,39,36,20,0,"{'abc': 22, 'ab': 4, 'bank': 6, 'formation': 2, 'finish': 2, 'cd': 3}","{'space/abc': 21, 'defend/ab': 4, 'space/bank': 6, 'close/formation': 2, 'close/finish': 2, 'defend/cd': 3}",0
+long,八神,11,1,82,37,10,10,"{'super': 10, 'ABC': 31, 'AB': 1, 'other': 1}","{'ABC': 8, 'super': 2, 'AB': 1, 'other': 1}",118,54,10,1081,978,1018,26,"{'save': 1033, 'cash': 17, 'abc': 31}","{'defend/save': 629, 'space/save': 169, 'confirm/save': 63, 'space/abc': 8, 'confirm/cash': 4}",10
+long,大門,11,1,90,67,10,10,"{'AB': 64, 'super': 10, 'ABC': 16, 'CD': 1}","{'AB': 53, 'super': 9, 'ABC': 16}",30,17,10,227,191,202,4,"{'save': 145, 'ab': 64, 'abc': 17, 'cd': 1}","{'space/save': 78, 'defend/ab': 53, 'space/abc': 17, 'confirm/save': 3, 'defend/save': 2}",0
+long,神樂,11,1,31,21,11,2,"{'AB': 38, 'CD': 7, 'super': 11, 'ABC': 14}","{'AB': 28, 'CD': 4, 'super': 7, 'ABC': 14}",16,6,8,121,108,89,23,"{'save': 52, 'ab': 38, 'cd': 8, 'formation': 9, 'abc': 14}","{'space/save': 37, 'defend/ab': 28, 'defend/cd': 5, 'confirm/formation': 6, 'space/abc': 14, 'defend/save': 1}",8
+guarded,八神,11,2,76,35,9,9,"{'super': 9, 'AB': 2, 'other': 2}","{'super': 4, 'AB': 1}",106,44,9,738,737,727,0,{'save': 738},{'defend/save': 304},0
+guarded,大門,11,2,76,57,18,18,"{'CD': 6, 'super': 18, 'ABC': 20}","{'ABC': 20, 'super': 9, 'CD': 1}",41,11,18,235,171,213,0,"{'save': 216, 'abc': 19}","{'space/save': 68, 'space/abc': 19, 'confirm/save': 2}",0
+guarded,神樂,11,2,30,21,22,15,{'super': 22},{'super': 2},15,0,14,20,0,0,2,"{'cash': 8, 'formation': 11, 'save': 1}","{'confirm/cash': 1, 'confirm/formation': 2}",14

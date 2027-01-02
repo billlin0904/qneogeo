@@ -1,0 +1,170 @@
+{
+ "base": {
+  "loops": 11,
+  "clear": 4,
+  "rounds": 217,
+  "wins": 131,
+  "uses": 89,
+  "hit": 85,
+  "costs": {
+   "CD": 14,
+   "super": 89,
+   "ABC": 1,
+   "AB": 2,
+   "other": 1
+  },
+  "last_costs": {
+   "super": 22,
+   "CD": 4,
+   "ABC": 1,
+   "AB": 1
+  },
+  "windows": 168,
+  "dry": 53,
+  "converted": 68,
+  "n": 0,
+  "bayes": 0,
+  "positive": 0,
+  "cap": 0,
+  "choices": {},
+  "last": {},
+  "confirm_cast": 0
+ },
+ "revised": {
+  "loops": 11,
+  "clear": 1,
+  "rounds": 153,
+  "wins": 96,
+  "uses": 16,
+  "hit": 15,
+  "costs": {
+   "CD": 82,
+   "super": 16,
+   "ABC": 53,
+   "AB": 4
+  },
+  "last_costs": {
+   "CD": 82,
+   "super": 16,
+   "ABC": 52,
+   "AB": 4
+  },
+  "windows": 122,
+  "dry": 92,
+  "converted": 16,
+  "n": 279,
+  "bayes": 232,
+  "positive": 195,
+  "cap": 0,
+  "choices": {
+   "cd": 83,
+   "bank": 96,
+   "finish": 44,
+   "abc": 50,
+   "ab": 4,
+   "formation": 2
+  },
+  "last": {
+   "defend/cd": 83,
+   "space/bank": 85,
+   "close/finish": 44,
+   "defend/bank": 10,
+   "space/abc": 49,
+   "defend/ab": 4,
+   "close/formation": 2,
+   "close/bank": 1
+  },
+  "confirm_cast": 0
+ },
+ "long": {
+  "loops": 11,
+  "clear": 1,
+  "rounds": 203,
+  "wins": 125,
+  "uses": 31,
+  "hit": 22,
+  "costs": {
+   "super": 31,
+   "ABC": 61,
+   "AB": 103,
+   "CD": 8,
+   "other": 1
+  },
+  "last_costs": {
+   "AB": 82,
+   "ABC": 38,
+   "super": 18,
+   "CD": 4,
+   "other": 1
+  },
+  "windows": 164,
+  "dry": 77,
+  "converted": 28,
+  "n": 1429,
+  "bayes": 1277,
+  "positive": 1309,
+  "cap": 53,
+  "choices": {
+   "save": 1230,
+   "cash": 17,
+   "abc": 62,
+   "ab": 102,
+   "cd": 9,
+   "formation": 9
+  },
+  "last": {
+   "defend/save": 632,
+   "space/save": 284,
+   "confirm/save": 66,
+   "defend/ab": 81,
+   "space/abc": 39,
+   "confirm/cash": 4,
+   "defend/cd": 5,
+   "confirm/formation": 6
+  },
+  "confirm_cast": 18
+ },
+ "guarded": {
+  "loops": 11,
+  "clear": 2,
+  "rounds": 182,
+  "wins": 113,
+  "uses": 49,
+  "hit": 42,
+  "costs": {
+   "CD": 6,
+   "super": 49,
+   "ABC": 20,
+   "AB": 2,
+   "other": 2
+  },
+  "last_costs": {
+   "ABC": 20,
+   "super": 15,
+   "CD": 1,
+   "AB": 1
+  },
+  "windows": 162,
+  "dry": 55,
+  "converted": 41,
+  "n": 993,
+  "bayes": 908,
+  "positive": 940,
+  "cap": 2,
+  "choices": {
+   "save": 955,
+   "abc": 19,
+   "cash": 8,
+   "formation": 11
+  },
+  "last": {
+   "defend/save": 304,
+   "space/save": 68,
+   "space/abc": 19,
+   "confirm/cash": 1,
+   "confirm/formation": 2,
+   "confirm/save": 2
+  },
+  "confirm_cast": 14
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "fit": [
+  1,
+  9,
+  16,
+  25,
+  33,
+  44,
+  52,
+  60,
+  72,
+  83,
+  95,
+  103
+ ],
+ "validation": [
+  115,
+  122,
+  134,
+  144
+ ],
+ "level8": [
+  5,
+  14,
+  23,
+  32,
+  39,
+  46,
+  57,
+  65,
+  74,
+  91,
+  106
+ ],
+ "split": "entire cold start",
+ "end": "first round result + wait for actual handoff or stage end",
+ "team": [
+  27,
+  2,
+  15
+ ],
+ "compare": "fixed complete local test02b openings, exclude incomplete d081, no continues",
+ "seed": 24561
+}
